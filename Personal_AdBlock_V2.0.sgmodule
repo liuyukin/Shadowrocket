@@ -1,5 +1,6 @@
 #!name=Personal AdBlock 私人定制精简版 V2.0
-#!desc=面向 Shadowrocket 2.2.93，基于机主已装 187 款 App + 9 家指定银行/云闪付 + 微信/支付宝高频生活小程序 + 通用广告 SDK 精准裁剪；彻底移除未装 App 规则与同应用脚本重叠，MITM 域名大幅瘦身，零语法错误、零冲突、零死链。
+#!desc=【更新：2026-12-18 14:47｜v2.0.3 腾讯视频小火箭适配+禁QUIC】面向 Shadowrocket 2.2.93，基于机主已装 187 款 App + 9 家指定银行/云闪付 + 微信/支付宝高频生活小程序 + 通用广告 SDK 精准裁剪；彻底移除未装 App 规则与同应用脚本重叠，MITM 域名大幅瘦身，零语法错误、零冲突、零死链。
+#!date=2026-12-18 14:47
 #!author=yfamilys / fmz200 / ddgksf2013（原作者）
 #!category=Personal AdBlock
 #!arguments=bili_displayUpList:show,bili_purifyComment:true,bili_sponsorBlock:false,bili_logLevel:off,屏蔽上传按钮:true,屏蔽选段按钮:true,屏蔽Shorts按钮:false,字幕翻译语言:off,启用调试模式:false
