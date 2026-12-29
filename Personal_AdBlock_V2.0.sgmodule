@@ -1,6 +1,6 @@
 #!name=Personal AdBlock 私人定制精简版 V2.0
-#!desc=【更新：2026-12-18 15:32｜v2.0.4 清京东SSL报错+放行抖音长连+补全天漏网】面向 Shadowrocket 2.2.93，基于机主已装 187 款 App + 9 家指定银行/云闪付 + 微信/支付宝高频生活小程序 + 通用广告 SDK 精准裁剪；彻底移除未装 App 规则与同应用脚本重叠，MITM 域名大幅瘦身，零语法错误、零冲突、零死链。
-#!date=2026-12-18 15:32
+#!desc=【更新：2026-12-29 10:38｜v2.0.5 吸纳秋风规则精选精华(零冲突)】面向 Shadowrocket 2.2.93，基于机主已装 187 款 App + 9 家指定银行/云闪付 + 微信/支付宝高频生活小程序 + 通用广告 SDK 精准裁剪；彻底移除未装 App 规则与同应用脚本重叠，MITM 域名大幅瘦身，零语法错误、零冲突、零死链。
+#!date=2026-12-29 10:38
 #!author=yfamilys / fmz200 / ddgksf2013（原作者）
 #!category=Personal AdBlock
 #!arguments=bili_displayUpList:show,bili_purifyComment:true,bili_sponsorBlock:false,bili_logLevel:off,屏蔽上传按钮:true,屏蔽选段按钮:true,屏蔽Shorts按钮:false,字幕翻译语言:off,启用调试模式:false
@@ -1266,7 +1266,7 @@ DOMAIN-SUFFIX,coral-task.uc.cn,REJECT
 DOMAIN-SUFFIX,coop.pop.baofeng.com,REJECT
 DOMAIN-SUFFIX,conv.youdao.com,REJECT
 DOMAIN-SUFFIX,contentrecommend-out.mobile.sina.cn,REJECT
-DOMAIN-SUFFIX,config.unityads.unity3d.com,REJECT
+DOMAIN-SUFFIX,unityads.unity3d.com,REJECT
 DOMAIN-SUFFIX,config.push.sogou.com,REJECT
 DOMAIN-SUFFIX,config.kuyun.com,REJECT
 DOMAIN-SUFFIX,config.baofeng.net,REJECT
@@ -1482,7 +1482,7 @@ DOMAIN-SUFFIX,api.cupid.iqiyi.com,REJECT
 DOMAIN-SUFFIX,api.cmt.mob.com,REJECT
 DOMAIN-SUFFIX,api.apps.sina.cn,REJECT
 DOMAIN-SUFFIX,api-push.meizu.com,REJECT
-DOMAIN-SUFFIX,api-htp.beizi.biz,REJECT
+DOMAIN-SUFFIX,beizi.biz,REJECT
 DOMAIN-SUFFIX,api-game.meizu.com,REJECT
 DOMAIN-SUFFIX,api-flow.flyme.cn,REJECT
 DOMAIN-SUFFIX,apas.aipai.com,REJECT
@@ -2303,7 +2303,6 @@ DOMAIN-SUFFIX,jpush.cn,REJECT
 DOMAIN-SUFFIX,jpush.io,REJECT
 DOMAIN,sdk.tianmu.mobi,REJECT
 DOMAIN,tracker.tianmu.mobi,REJECT
-DOMAIN,sdk.beizi.biz,REJECT
 DOMAIN,gdfp.gifshow.com,REJECT
 DOMAIN-SUFFIX,adukwai.com,REJECT
 DOMAIN,adx.adtaipo.com,REJECT
@@ -2344,7 +2343,8 @@ DOMAIN-SUFFIX,-normal-lq.zijieapi.com,REJECT
 DOMAIN,smartad.10010.com,REJECT
 DOMAIN,track-report.wojiazongguan.cn,REJECT
 DOMAIN-SUFFIX,e.kuaishou.cn,REJECT
-DOMAIN,api.htp.ad-scope.com.cn,REJECT
+DOMAIN-SUFFIX,ad-scope.com,REJECT
+DOMAIN-SUFFIX,ad-scope.com.cn,REJECT
 DOMAIN,iacc.stgw.qq.com,REJECT
 DOMAIN,tacc.video.qq.com,REJECT
 DOMAIN,finderdsp.video.qq.com,REJECT
@@ -2354,6 +2354,106 @@ DOMAIN,httpdns.meituan.com,REJECT
 DOMAIN,config.jpush-ipv6.cn,REJECT
 DOMAIN,beacon.cdn.qq.com,REJECT
 DOMAIN,statistic.live.126.net,REJECT
+
+# 2.2) 秋风规则精选补充（全天日志实测漏网 / 通用广告 SDK / 已装 App 纯广告域）
+DOMAIN,shihuo-new.log.shihuocdn.cn,REJECT
+DOMAIN,shihuo.log.shihuocdn.cn,REJECT
+DOMAIN,apd-pcdnwxstat.teg.tencent-cloud.net,REJECT
+DOMAIN,apd-pcdnwxnat.teg.tencent-cloud.net,REJECT
+DOMAIN,audid-api.taobao.com,REJECT
+DOMAIN,ex.m.jd.com,REJECT
+DOMAIN,sh.jd.com,REJECT
+DOMAIN,uranus.jd.com,REJECT
+DOMAIN,im-x.jd.com,REJECT
+DOMAIN,badjs.weixinbridge.com,REJECT
+DOMAIN,upc.zztfly.com,REJECT
+DOMAIN,ogads-pa.clients6.google.com,REJECT
+DOMAIN-SUFFIX,sigmob.com,REJECT
+DOMAIN-SUFFIX,getui.cn,REJECT
+DOMAIN-SUFFIX,vlion.cn,REJECT
+DOMAIN-SUFFIX,1rtb.com,REJECT
+DOMAIN-SUFFIX,adjust.cn,REJECT
+DOMAIN-SUFFIX,vungle.com,REJECT
+DOMAIN,api.htp.hubcloud.com.cn,REJECT
+DOMAIN,res.hubcloud.com.cn,REJECT
+DOMAIN,res1.hubcloud.com.cn,REJECT
+DOMAIN,res2.hubcloud.com.cn,REJECT
+DOMAIN,res3.hubcloud.com.cn,REJECT
+DOMAIN,sdktmp.hubcloud.com.cn,REJECT
+DOMAIN,v.adx.hubcloud.com.cn,REJECT
+DOMAIN,ad.partner.gifshow.com,REJECT
+DOMAIN,promotion-partner.kuaishou.com,REJECT
+DOMAIN,open.kuaishouzt.com,REJECT
+DOMAIN,open.kwaizt.com,REJECT
+DOMAIN,ali-ad.a.yximgs.com,REJECT
+DOMAIN,hw-ot-ad.a.yximgs.com,REJECT
+DOMAIN,tx-ad.a.yximgs.com,REJECT
+DOMAIN-KEYWORD,-ad.video.yximgs.com,REJECT
+DOMAIN,w1.askwai.com,REJECT
+DOMAIN,w1.gskwai.com,REJECT
+DOMAIN,w1.kskwai.com,REJECT
+DOMAIN,mores.toponad.com,REJECT
+DOMAIN,event.tradplusad.com,REJECT
+DOMAIN,o-sdk.mediation.unity3d.com,REJECT
+DOMAIN,cdn.iads.unitychina.cn,REJECT
+DOMAIN,adexp.liftoff.io,REJECT
+DOMAIN,click.liftoff.io,REJECT
+DOMAIN,impression-asia.liftoff.io,REJECT
+DOMAIN,cdn.liftoff-creatives.io,REJECT
+DOMAIN,adexp.chinaliftoff.io,REJECT
+DOMAIN,click.chinaliftoff.io,REJECT
+DOMAIN,click4.chinaliftoff.io,REJECT
+DOMAIN,impression-asia.chinaliftoff.io,REJECT
+DOMAIN,cdn.chinaliftoff-creatives.io,REJECT
+DOMAIN,msdk.voiceads.cn,REJECT
+DOMAIN,rtb.voiceads.cn,REJECT
+DOMAIN,adx-saas.advlion.com,REJECT
+DOMAIN,bj-td-menta-01-callback.advlion.com,REJECT
+DOMAIN,s1.cdn-sg.advlion.com,REJECT
+DOMAIN,wwads.cn,REJECT
+DOMAIN,adservice.google.com,REJECT
+DOMAIN-SUFFIX,googleadservices-cn.com,REJECT
+DOMAIN-SUFFIX,googletagservices-cn.com,REJECT
+DOMAIN,public.gdtimg.com,REJECT
+DOMAIN,review.gdtimg.com,REJECT
+DOMAIN,adstore-1252524079.file.myqcloud.com,REJECT
+DOMAIN,adstore-index-1252524079.file.myqcloud.com,REJECT
+DOMAIN,ads-img-bak.xhscdn.com,REJECT
+DOMAIN,ads-vp5.xhscdn.com,REJECT
+DOMAIN,wxsnsad.tc.qq.com,REJECT
+DOMAIN,1500020991.vodplayer.wxamedia.com,REJECT
+DOMAIN,1500022744.vodplayer.wxamedia.com,REJECT
+DOMAIN,1500026601.vodplayer.wxamedia.com,REJECT
+DOMAIN,wxaintpcos.wxqcloud.qq.com.cn,REJECT
+DOMAIN,bdad.123pan.cn,REJECT
+DOMAIN,hugelog.fcbox.com,REJECT
+DOMAIN,uedas.qidian.com,REJECT
+DOMAIN,zhihu-web-analytics.zhihu.com,REJECT
+DOMAIN,lives.l.ott.video.qq.com,REJECT
+DOMAIN,tj.video.qq.com,REJECT
+DOMAIN,ykad-gateway.youku.com,REJECT
+DOMAIN,report.tencentmusic.com,REJECT
+DOMAIN,bdlog.tanx.com,REJECT
+DOMAIN,ifs.tanx.com,REJECT
+DOMAIN,adash-emas.cn-hangzhou.aliyuncs.com,REJECT
+DOMAIN,beacon-api.aliyuncs.com,REJECT
+DOMAIN,addata.jd.com,REJECT
+DOMAIN,knicks.jd.com,REJECT
+DOMAIN,orbit.jd.com,REJECT
+DOMAIN,skdisplay.jd.com,REJECT
+DOMAIN,wn.x.jd.com,REJECT
+DOMAIN,xlog.jd.com,REJECT
+DOMAIN,abtest-ch.snssdk.com,REJECT
+DOMAIN,analytics.oceanengine.com,REJECT
+DOMAIN,lf-event-manager.oceanengine.com,REJECT
+DOMAIN,log.amemv.com,REJECT
+DOMAIN,log.zijieapi.com,REJECT
+DOMAIN,api5-normal-quic-lf.ixigua.com,REJECT
+DOMAIN,success.ctobsnssdk.com,REJECT
+DOMAIN,tobapplog.ctobsnssdk.com,REJECT
+DOMAIN,ads-api.twitter.com,REJECT
+DOMAIN,events.reddit.com,REJECT
+DOMAIN,events.redditmedia.com,REJECT
 
 # 3) 复合逻辑规则（B站 / 小红书 / 字节系 / 闲鱼 / 通用广告）
 AND,((DOMAIN-SUFFIX,chat.bilibili.com),(OR,((DOMAIN-KEYWORD,stun),(DOMAIN-KEYWORD,tracker),(DOMAIN-KEYWORD,p2p)))),REJECT
